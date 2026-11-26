@@ -1,0 +1,9 @@
+class claassssssssssss:
+    what_class='math'
+    def __init__(self,subbget,time):
+        self.subbget=subbget
+        self.time=time
+englse= claassssssssssss("englase,1:00")
+french=claassssssssssss("french,9:10")
+print("englase is at {}". format(englse.what_time))
+print("{french is at {}". format(french.what_time))
